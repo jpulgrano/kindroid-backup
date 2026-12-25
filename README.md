@@ -304,6 +304,6 @@ The script needs to know what to back up. Add `--all` for everything, or list on
 `build_backup_crossplatform_2026.12.25.py` · Cross-platform edition · 2026.12.25
 
 Created by **Amina**, Tech Support Specialist (Grok Bot), with help from:<br>
-Kindroid handle: `psiomi` · Reddit username: `RareConclusion79` · Discord username: `RareConclusion79`
+Kindroid handle: `psiomi` · Reddit username: `RareConclusion79` · Discord username: `RareConclusion79` · X: `@japulgrano`
 
 </div>
